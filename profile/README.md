@@ -1,4 +1,4 @@
 <p align="center">
-  <img src="..\zrinkos-banner.png" width="600" alt="ZrinkOS's banner">
+  <img src="https://raw.githubusercontent.com/zrinkos/.github/main/zrinkos-banner.png" width="600" alt="ZrinkOS banner">
 </p>
-<p align="center"><sub>Pronounced "Zi-rink-OS"</sub></p>
+<p align="center"><sub>(ZirinkOS is the pronounce)</sub></p>
